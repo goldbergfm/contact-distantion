@@ -1,0 +1,286 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px '.AppleSystemUIFontMonospaced'; color: #000000; color: rgba(0, 0, 0, 0.85)}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px '.AppleSystemUIFontMonospaced'; color: #000000; color: rgba(0, 0, 0, 0.85); min-height: 15.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">[slides]</p>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="ru"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;контакт и дистанция — интеллектуальный минимализм&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* 1. ГЛОБАЛЬНЫЕ СТИЛИ */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #121214;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 50px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: lowercase; /* принудительный нижний регистр */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* 2. КОНТЕЙНЕР СЛАЙДА (1080x1350) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.slide-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 1080px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 1350px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #1a1b1e; /* глубокий графитовый */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 100px 80px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* 3. ФОНОВЫЕ ИЗОБРАЖЕНИЯ */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.slide-bg {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>object-fit: cover;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.4; /* приглушаем для читаемости текста */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.content-layer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* 4. ТИПОГРАФИКА */</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Номер страницы (верхний правый угол) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.page-number {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 80px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Заголовки (Bebas Neue - Condensed Bold) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Bebas Neue', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 110px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 0.95;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: -0.01em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.accent-heading {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #fdd5bd; /* мягкий персик */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Bebas Neue', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.05em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Основной текст */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.content-area {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-grow: 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 850px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.body-paragraph {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 34px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.45;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.emphasis {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #fdd5bd;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Колонтитул (низ) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Специальный стиль для обложки */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.title-slide .main-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 160px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.title-slide .body-paragraph {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container title-slide" id="slide1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/14632456014325156001" class="slide-bg" alt="abstract dark violet texture"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;01&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;контакт и&lt;br&gt;дистанция.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;на каком расстоянии тебе сейчас живо и спокойно быть в контакте?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph emphasis" style="font-size: 24px; opacity: 0.6;"&gt;серия наблюдений&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/7017010743828719709" class="slide-bg" alt="minimalist dark interior"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;02&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;это не про выбор.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;автоматическая&lt;br&gt;настройка.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;дистанция — это реакция психики, которая включается сразу, как только появляется контакт.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;кто-то говорит быстрее, чтобы не потерять связь. кто-то замирает. кто-то соглашается раньше, чем успевает понять свои чувства.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/7592178767670240058" class="slide-bg" alt="macro fabric texture dark"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;03&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;тело замечает раньше.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;сжатие и&lt;br&gt;напряжение.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;дыхание короче. плечи вверх. внутри — готовность не ошибиться. это попытка психики справиться с напряжением контакта.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph emphasis"&gt;если этот момент не заметить — пространство между «мной и собой» схлопывается.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/16916531392800544307" class="slide-bg" alt="abstract flowing lines purple"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;04&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;граница почти невидима.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;иллюзия&lt;br&gt;близости.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;чужое настроение становится фоном для моего. чужая дистанция определяет моё состояние.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;узел в солнечном сплетении — постоянная готовность считывать другого, чтобы оставаться в безопасности.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/8899124123972108898" class="slide-bg" alt="minimalist still life glass"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;05&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;быть удобным.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;цена&lt;br&gt;связи.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;мы перестаём чувствовать, чего хотим, и начинаем избегать напряжения. это не удерживает контакт.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph emphasis"&gt;это удерживает колоссальное внутреннее напряжение, чтобы не разрушить хрупкую конструкцию отношений.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/16597402887491154437" class="slide-bg" alt="moody dark horizon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;06&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;устойчивость снаружи.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;угроза&lt;br&gt;целостности.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;состояние начинает зависеть от того, доступен ли другой прямо сейчас. это не про слабость.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;пока опора снаружи — любое отдаление партнера ощущается как угроза не отношениям, а самому существованию «я».&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/11400226391465531145" class="slide-bg" alt="shadow branch wall"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;07&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;она никуда не уходила.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;право на&lt;br&gt;отдельность.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;возвращение начинается с маленького зазора. с вдоха, который не подстраивается под чужой темп.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;момент, когда замечаешь, что плечи напряжены — и разрешаешь им просто опуститься. возвращение к себе.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/16184535255489638629" class="slide-bg" alt="abstract bokeh purple black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;08&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="accent-heading"&gt;тело возвращается первым.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title"&gt;не знаю вместо&lt;br&gt;нормально.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph"&gt;пауза вместо немедленного ответа. слово с собственным весом за ним.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph emphasis"&gt;можно быть рядом и не исчезать. быть отдельным и не терять глубину живого контакта.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;рефлексия.fm&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="slide-container" id="slide9" style="background-color: #121214;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="http://googleusercontent.com/image_collection/image_retrieval/106062800929233502" class="slide-bg" alt="empty room corner light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="page-number"&gt;09&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content-layer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-title" style="font-size: 80px; margin-top: 150px;"&gt;что помогает тебе&lt;br&gt;замечать себя прямо&lt;br&gt;внутри контакта?&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="content-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="body-paragraph emphasis"&gt;рефлексия.fm / t.me/reflex_fm&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;подписывайся, чтобы не исчезать.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+<p class="p3"><br></p>
+</body>
+</html>
